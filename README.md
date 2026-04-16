@@ -309,12 +309,3 @@ pm2 start server.js --name student-api
 **Photo not showing:**
 - Confirm `VITE_API_BASE_URL` is set in `frontend/.env`
 - Check that `backend/uploads/` directory exists
-
----
-
-## 👨‍💻 Author
-
-Built as a technical assessment for **Junior Full Stack Developer** position.
-
-- **Stack**: React + Express + PostgreSQL
-- **Submitted**: April 2026
